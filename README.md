@@ -61,6 +61,4 @@ Database sqflite hanya berjalan di perangkat Android (bukan di Chrome).
 - Belum ada notifikasi dan sinkronisasi online
 
 ## Anggota Kelompok 5
-- [nama - NIM]
-- [nama - NIM]
-- [nama - NIM]
+- [Reva Liza Febrianti - 24346039]
